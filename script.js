@@ -1,3 +1,113 @@
+/* =========================================================
+   DAFTAR VIDEO PORTFOLIO
+   ---------------------------------------------------------
+   Cukup edit bagian ini untuk menambah, mengganti, atau
+   menghapus video. Jumlah "X VIDEOS" di kartu dan nomor
+   01, 02, 03 terhitung otomatis.
+
+   Ada 3 jenis isian:
+
+   1) Video yang diputar langsung di portfolio
+      (file .mp4 di GitHub atau di Cloudflare R2):
+      {
+          src: "assets/videos/nama-video.mp4",
+          poster: "assets/posters/nama-video.jpg",   // opsional
+          title: "JUDUL SINGKAT"                       // opsional
+      }
+
+   2) Video TikTok / Instagram (dibuka di tab baru):
+      {
+          link: "https://www.tiktok.com/@akun/video/123",
+          image: "assets/images/gambar-sampul.jpg",
+          title: "JUDUL SINGKAT",
+          desc: "Keterangan singkat (opsional)."
+      }
+
+   3) Video YouTube (dibuka di tab baru):
+      {
+          youtube: "ID_VIDEO",        // bagian setelah watch?v=
+          title: "JUDUL SINGKAT"
+      }
+
+   Jangan lupa tanda koma di antara setiap { ... }.
+========================================================= */
+
+const PORTFOLIO_VIDEOS = {
+
+    /* ---------- 01 — SHORT FORM ---------- */
+    short: [
+
+        { src: "assets/videos/short/short-01.mp4", poster: "assets/posters/short/short-01.jpg", title: "SHORT FORM 01" },
+        { src: "assets/videos/short/short-02.mp4", poster: "assets/posters/short/short-02.jpg", title: "SHORT FORM 02" },
+        { src: "assets/videos/short/short-03.mp4", poster: "assets/posters/short/short-03.jpg", title: "SHORT FORM 03" },
+        { src: "assets/videos/short/short-04.mp4", poster: "assets/posters/short/short-04.jpg", title: "SHORT FORM 04" },
+        { src: "assets/videos/short/short-05.mp4", poster: "assets/posters/short/short-05.jpg", title: "SHORT FORM 05" },
+        { src: "assets/videos/short/short-06.mp4", poster: "assets/posters/short/short-06.jpg", title: "SHORT FORM 06" },
+        { src: "assets/videos/short/short-07.mp4", poster: "assets/posters/short/short-07.jpg", title: "SHORT FORM 07" },
+        { src: "assets/videos/short/short-08.mp4", poster: "assets/posters/short/short-08.jpg", title: "SHORT FORM 08" },
+        { src: "assets/videos/short/short-09.mp4", poster: "assets/posters/short/short-09.jpg", title: "SHORT FORM 09" },
+        { src: "assets/videos/short/short-10.mp4", poster: "assets/posters/short/short-10.jpg", title: "SHORT FORM 10" },
+        { src: "assets/videos/short/short-11.mp4", poster: "assets/posters/short/short-11.jpg", title: "SHORT FORM 11" },
+        { src: "assets/videos/short/short-12.mp4", poster: "assets/posters/short/short-12.jpg", title: "SHORT FORM 12" },
+        { src: "assets/videos/short/short-13.mp4", poster: "assets/posters/short/short-13.jpg", title: "SHORT FORM 13" },
+        { src: "assets/videos/short/short-14.mp4", poster: "assets/posters/short/short-14.jpg", title: "SHORT FORM 14" },
+
+        {
+            link: "https://www.tiktok.com/@lux_frame1/video/7673145643053157639",
+            image: "assets/images/luxury.jpg",
+            title: "FASHION — 852K+ VIEWS",
+            desc: "This fashion video reached 852K+ views on TikTok. Click to watch."
+        },
+
+        {
+            link: "https://vt.tiktok.com/ZSqRQqtVa/",
+            image: "assets/images/interior.jpeg",
+            title: "PROPERTY — 40K+ VIEWS",
+            desc: "This property design video reached 40K+ views on TikTok. Click to watch."
+        }
+
+    ],
+
+    /* ---------- 02 — LONG FORM ---------- */
+    long: [
+
+        { src: "assets/videos/long/long-01.mp4", poster: "assets/posters/long/long-01.jpg", title: "TRAVEL VLOG" },
+
+        {
+            youtube: "WAfKqEUP4uI",
+            title: "EVENT — DEKLARASI YAKUZA SALATIGA"
+        }
+
+    ],
+
+    /* ---------- 03 — CINEMATIC ---------- */
+    cinematic: [
+
+        { src: "assets/videos/cinematic/cinematic-01.mp4", poster: "assets/posters/cinematic/cinematic-01.jpg", title: "CINEMATIC 01" },
+        { src: "assets/videos/cinematic/cinematic-02.mp4", poster: "assets/posters/cinematic/cinematic-02.jpg", title: "CINEMATIC 02" },
+        { src: "assets/videos/cinematic/cinematic-03.mp4", poster: "assets/posters/cinematic/cinematic-03.jpg", title: "CINEMATIC 03" },
+        { src: "assets/videos/cinematic/cinematic-04.mp4", poster: "assets/posters/cinematic/cinematic-04.jpg", title: "CINEMATIC 04" },
+        { src: "assets/videos/cinematic/cinematic-05.mp4", poster: "assets/posters/cinematic/cinematic-05.jpg", title: "CINEMATIC 05" },
+        { src: "assets/videos/cinematic/cinematic-06.mp4", poster: "assets/posters/cinematic/cinematic-06.jpg", title: "CINEMATIC 06" }
+
+    ],
+
+    /* ---------- 04 — AUTOMOTIVE ---------- */
+    automotive: [
+
+        { src: "assets/videos/automotive/automotive-01.mp4", poster: "assets/posters/automotive/automotive-01.jpg", title: "AUTOMOTIVE 01" },
+        { src: "assets/videos/automotive/automotive-02.mp4", poster: "assets/posters/automotive/automotive-02.jpg", title: "AUTOMOTIVE 02" },
+        { src: "assets/videos/automotive/automotive-03.mp4", poster: "assets/posters/automotive/automotive-03.jpg", title: "AUTOMOTIVE 03" },
+        { src: "assets/videos/automotive/automotive-04.mp4", poster: "assets/posters/automotive/automotive-04.jpg", title: "AUTOMOTIVE 04" },
+        { src: "assets/videos/automotive/automotive-05.mp4", poster: "assets/posters/automotive/automotive-05.jpg", title: "AUTOMOTIVE 05" },
+        { src: "assets/videos/automotive/automotive-06.mp4", poster: "assets/posters/automotive/automotive-06.jpg", title: "AUTOMOTIVE 06" },
+        { src: "assets/videos/automotive/automotive-07.mp4", poster: "assets/posters/automotive/automotive-07.jpg", title: "AUTOMOTIVE 07" }
+
+    ]
+
+};
+
+
 document.addEventListener("DOMContentLoaded", () => {
 
     /* =====================================================
@@ -413,7 +523,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const heroImage = document.querySelector(".hero-image img");
 
-    if (heroImage) {
+    const canHover =
+        window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    if (heroImage && canHover && !prefersReducedMotion) {
 
         document.addEventListener("mousemove", (event) => {
 
@@ -461,126 +574,119 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================================
-       TRAVEL VIDEO MODAL
+       SHOWCASE — DIBANGUN DARI videos.js
     ===================================================== */
 
-    const videoModal =
-        document.getElementById("videoModal");
+    const VIDEO_DATA =
+        typeof PORTFOLIO_VIDEOS === "object" ? PORTFOLIO_VIDEOS : {};
 
-    const modalVideo =
-        document.getElementById("modalVideo");
+    const escapeHTML = (text) =>
+        String(text ?? "").replace(/[&<>"']/g, (c) => ({
+            "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        })[c]);
 
-    const videoModalClose =
-        document.getElementById("videoModalClose");
+    const pad = (n) => String(n).padStart(2, "0");
 
 
-    function openVideoModal(videoSource) {
+    function buildCard(item, index, label) {
 
-        if (!videoModal || !modalVideo || !videoSource) {
-            return;
+        const number = pad(index + 1);
+        const title = escapeHTML(item.title || `${label} ${number}`);
+        const card = document.createElement("button");
+
+        card.type = "button";
+        card.className = "showcase-card";
+
+        let media = "";
+        let action = "WATCH VIDEO";
+        let desc = "";
+
+        if (item.src) {
+
+            card.dataset.video = item.src;
+
+            media = `<video src="${escapeHTML(item.src)}"${item.poster ? ` poster="${escapeHTML(item.poster)}"` : ""} muted loop playsinline preload="none"></video>`;
+
+        } else if (item.youtube) {
+
+            card.dataset.youtube = item.youtube;
+
+            const thumb = item.image || `https://i.ytimg.com/vi/${encodeURIComponent(item.youtube)}/hqdefault.jpg`;
+
+            media = `<img src="${escapeHTML(thumb)}" alt="${title}" loading="lazy">`;
+            action = "WATCH ON YOUTUBE ↗";
+
+        } else if (item.link) {
+
+            card.dataset.link = item.link;
+
+            media = item.image
+                ? `<img src="${escapeHTML(item.image)}" alt="${title}" loading="lazy">`
+                : "";
+            action = /tiktok/i.test(item.link) ? "WATCH ON TIKTOK ↗" : "OPEN VIDEO ↗";
         }
 
-        modalVideo.pause();
+        if (item.desc) {
+            desc = `<span class="showcase-desc">${escapeHTML(item.desc)}</span>`;
+        }
 
-        modalVideo.removeAttribute("src");
+        card.innerHTML = `
+            ${media}
+            <div class="showcase-overlay"></div>
+            <span class="showcase-number">${number}</span>
+            <div class="showcase-info">
+                <strong>${action}</strong>
+                ${desc}
+                <small>${title}</small>
+            </div>`;
 
-        modalVideo.load();
-
-        modalVideo.src = videoSource;
-
-        videoModal.classList.add("active");
-
-        document.body.classList.add("video-open");
+        return card;
+    }
 
 
-        modalVideo.addEventListener(
-            "loadedmetadata",
-            () => {
+    const showcaseModals =
+        document.querySelectorAll(".showcase-modal[data-showcase]");
 
-                modalVideo.play().catch(() => {});
+    showcaseModals.forEach((modal) => {
 
-            },
-            {
-                once: true
+        const key = modal.dataset.showcase;
+        const items = Array.isArray(VIDEO_DATA[key]) ? VIDEO_DATA[key] : [];
+        const grid = modal.querySelector(".showcase-grid");
+        const label = (modal.querySelector(".showcase-heading span")?.textContent || "VIDEO").trim();
+
+        if (grid) {
+
+            if (items.length) {
+                items.forEach((item, i) => grid.appendChild(buildCard(item, i, label)));
+            } else {
+                grid.innerHTML = `<p class="showcase-empty">COMING SOON</p>`;
             }
-        );
-
-    }
-
-
-    function closeVideoModal() {
-
-        if (!videoModal || !modalVideo) {
-            return;
         }
 
-        modalVideo.pause();
-
-        modalVideo.currentTime = 0;
-
-        modalVideo.removeAttribute("src");
-
-        modalVideo.load();
-
-        videoModal.classList.remove("active");
-
-        document.body.classList.remove("video-open");
-
-    }
-
-
-    /* =====================================================
-       PROJECT 03 — TRAVEL
-    ===================================================== */
-
-    const videoTriggers =
-        document.querySelectorAll(".video-trigger");
-
-    videoTriggers.forEach((trigger) => {
-
-        trigger.addEventListener("click", (event) => {
-
-            event.preventDefault();
-
-            const videoSource =
-                trigger.getAttribute("data-video");
-
-            openVideoModal(videoSource);
-
-        });
-
+        document
+            .querySelectorAll(`[data-count="${key}"]`)
+            .forEach((el) => {
+                el.textContent = items.length === 1 ? "1 VIDEO" : `${items.length} VIDEOS`;
+            });
     });
 
 
-    if (videoModalClose) {
-
-        videoModalClose.addEventListener(
-            "click",
-            closeVideoModal
-        );
-
-    }
-
-
-    if (videoModal) {
-
-        videoModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === videoModal) {
-                    closeVideoModal();
-                }
-
-            }
-        );
-
-    }
-
-
     /* =====================================================
-       SHOWCASE MODAL HELPER
+       SHOWCASE OPEN / CLOSE
     ===================================================== */
+
+    function playVisible(modal) {
+
+        modal.querySelectorAll(".showcase-card video").forEach((video) => {
+
+            const rect = video.getBoundingClientRect();
+
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+                video.play().catch(() => {});
+            }
+        });
+    }
+
 
     function openShowcase(modal) {
 
@@ -590,53 +696,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
         document.body.classList.add("video-open");
 
-
-        /*
-         * Jangan langsung memainkan semua video.
-         * IntersectionObserver yang akan menentukan
-         * video mana yang boleh berjalan.
-         */
-
-        const videos =
-            modal.querySelectorAll(
-                ".showcase-card video"
-            );
-
-        videos.forEach((video) => {
-
+        modal.querySelectorAll(".showcase-card video").forEach((video) => {
             video.muted = true;
-
             video.pause();
-
         });
 
-
-        /*
-         * Setelah modal terbuka, cek video yang sedang
-         * terlihat di layar.
-         */
-
-        setTimeout(() => {
-
-            videos.forEach((video) => {
-
-                const rect =
-                    video.getBoundingClientRect();
-
-                const visible =
-                    rect.top < window.innerHeight &&
-                    rect.bottom > 0;
-
-                if (visible) {
-
-                    video.play().catch(() => {});
-
-                }
-
-            });
-
-        }, 100);
-
+        setTimeout(() => playVisible(modal), 100);
     }
 
 
@@ -644,1133 +709,203 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (!modal) return;
 
-        const videos =
-            modal.querySelectorAll(
-                ".showcase-card video"
-            );
-
-        videos.forEach((video) => {
-
-            video.pause();
-
-        });
+        modal.querySelectorAll(".showcase-card video").forEach((video) => video.pause());
 
         modal.classList.remove("active");
 
         document.body.classList.remove("video-open");
-
     }
 
-    /* =====================================================
-   SHOWCASE BACK BUTTON
-===================================================== */
 
-const showcaseBackButtons =
-    document.querySelectorAll(".showcase-back");
+    document.querySelectorAll(".showcase-trigger").forEach((trigger) => {
 
-showcaseBackButtons.forEach((button) => {
+        trigger.addEventListener("click", (event) => {
 
-    button.addEventListener("click", (event) => {
+            event.preventDefault();
 
-        event.preventDefault();
-        event.stopPropagation();
-
-        const modal =
-            button.closest(".showcase-modal");
-
-        if (!modal) return;
-
-        closeShowcase(modal);
-
-    });
-
-});
-
-
-    /* =====================================================
-       PROJECT 01 — FASHION
-    ===================================================== */
-
-    const fashionModal =
-        document.getElementById("fashionModal");
-
-    const fashionTriggers =
-        document.querySelectorAll(
-            ".fashion-trigger"
-        );
-
-    fashionTriggers.forEach((trigger) => {
-
-        trigger.addEventListener(
-            "click",
-            (event) => {
-
-                event.preventDefault();
-
-                openShowcase(fashionModal);
-
-            }
-        );
-
+            openShowcase(
+                document.querySelector(`.showcase-modal[data-showcase="${trigger.dataset.showcase}"]`)
+            );
+        });
     });
 
 
-    const fashionClose =
-        document.getElementById(
-            "fashionModalClose"
-        );
+    showcaseModals.forEach((modal) => {
 
-    if (fashionClose) {
+        modal.querySelector(".showcase-modal-close")
+            ?.addEventListener("click", () => closeShowcase(modal));
 
-        fashionClose.addEventListener(
-            "click",
-            () => {
-
-                closeShowcase(
-                    fashionModal
-                );
-
-            }
-        );
-
-    }
-
-
-    if (fashionModal) {
-
-        fashionModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === fashionModal) {
-
-                    closeShowcase(
-                        fashionModal
-                    );
-
-                }
-
-            }
-        );
-
-    }
-
-
-    /* =====================================================
-       PROJECT 02 — PROPERTY DESIGN
-    ===================================================== */
-
-    const propertyModal =
-        document.getElementById("propertyModal");
-
-    const propertyTriggers =
-        document.querySelectorAll(
-            ".property-trigger"
-        );
-
-    propertyTriggers.forEach((trigger) => {
-
-        trigger.addEventListener(
-            "click",
-            (event) => {
-
-                event.preventDefault();
-
-                openShowcase(propertyModal);
-
-            }
-        );
-
+        modal.addEventListener("click", (event) => {
+            if (event.target === modal) closeShowcase(modal);
+        });
     });
 
 
-    const propertyClose =
-        document.getElementById(
-            "propertyModalClose"
-        );
-
-    if (propertyClose) {
-
-        propertyClose.addEventListener(
-            "click",
-            () => {
-
-                closeShowcase(
-                    propertyModal
-                );
-
-            }
-        );
-
-    }
-
-
-    if (propertyModal) {
-
-        propertyModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === propertyModal) {
-
-                    closeShowcase(
-                        propertyModal
-                    );
-
-                }
-
-            }
-        );
-
-    }
-
-
     /* =====================================================
-       PROJECT 03 — TRAVEL & EVENT
+       PREVIEW: HANYA VIDEO YANG TERLIHAT YANG PLAY
     ===================================================== */
 
-    const travelModal =
-        document.getElementById("travelModal");
+    const previewObserver = new IntersectionObserver((entries) => {
 
-    const travelTriggers =
-        document.querySelectorAll(
-            ".travel-trigger"
-        );
+        entries.forEach((entry) => {
 
-    travelTriggers.forEach((trigger) => {
+            const video = entry.target;
+            const modal = video.closest(".showcase-modal");
 
-        trigger.addEventListener(
-            "click",
-            (event) => {
-
-                event.preventDefault();
-
-                openShowcase(travelModal);
-
+            if (!modal || !modal.classList.contains("active")) {
+                video.pause();
+                return;
             }
-        );
 
-    });
-
-
-    const travelClose =
-        document.getElementById(
-            "travelModalClose"
-        );
-
-    if (travelClose) {
-
-        travelClose.addEventListener(
-            "click",
-            () => {
-
-                closeShowcase(
-                    travelModal
-                );
-
+            if (entry.isIntersecting) {
+                video.muted = true;
+                video.play().catch(() => {});
+            } else {
+                video.pause();
             }
-        );
+        });
 
-    }
+    }, { threshold: 0.25 });
 
 
-    if (travelModal) {
-
-        travelModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === travelModal) {
-
-                    closeShowcase(
-                        travelModal
-                    );
-
-                }
-
-            }
-        );
-
-    }
-
-
-    /* =====================================================
-       PROJECT 06 — MOTION
-    ===================================================== */
-
-    const motionModal =
-        document.getElementById("motionModal");
-
-    const motionTriggers =
-        document.querySelectorAll(
-            ".motion-trigger"
-        );
-
-    motionTriggers.forEach((trigger) => {
-
-        trigger.addEventListener(
-            "click",
-            (event) => {
-
-                event.preventDefault();
-
-                openShowcase(motionModal);
-
-            }
-        );
-
-    });
-
-
-    const motionClose =
-        document.getElementById(
-            "motionModalClose"
-        );
-
-    if (motionClose) {
-
-        motionClose.addEventListener(
-            "click",
-            () => {
-
-                closeShowcase(
-                    motionModal
-                );
-
-            }
-        );
-
-    }
-
-
-    if (motionModal) {
-
-        motionModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === motionModal) {
-
-                    closeShowcase(
-                        motionModal
-                    );
-
-                }
-
-            }
-        );
-
-    }
-
-
-    /* =====================================================
-       PROJECT 04 — AUTOMOTIVE
-    ===================================================== */
-
-    const automotiveModal =
-        document.getElementById("automotiveModal");
-
-    const automotiveTriggers =
-        document.querySelectorAll(
-            ".automotive-trigger"
-        );
-
-    automotiveTriggers.forEach((trigger) => {
-
-        trigger.addEventListener(
-            "click",
-            (event) => {
-
-                event.preventDefault();
-
-                openShowcase(automotiveModal);
-
-            }
-        );
-
-    });
-
-
-    const automotiveClose =
-        document.getElementById(
-            "automotiveModalClose"
-        );
-
-    if (automotiveClose) {
-
-        automotiveClose.addEventListener(
-            "click",
-            () => {
-
-                closeShowcase(
-                    automotiveModal
-                );
-
-            }
-        );
-
-    }
-
-
-    if (automotiveModal) {
-
-        automotiveModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === automotiveModal) {
-
-                    closeShowcase(
-                        automotiveModal
-                    );
-
-                }
-
-            }
-        );
-
-    }
-
-
-    /* =====================================================
-       PROJECT 05 — TRANSPORTATION
-    ===================================================== */
-
-    const transportationModal =
-        document.getElementById(
-            "transportationModal"
-        );
-
-    const transportationTriggers =
-        document.querySelectorAll(
-            ".transportation-trigger"
-        );
-
-    transportationTriggers.forEach((trigger) => {
-
-        trigger.addEventListener(
-            "click",
-            (event) => {
-
-                event.preventDefault();
-
-                openShowcase(
-                    transportationModal
-                );
-
-            }
-        );
-
-    });
-
-
-    const transportationClose =
-        document.getElementById(
-            "transportationModalClose"
-        );
-
-    if (transportationClose) {
-
-        transportationClose.addEventListener(
-            "click",
-            () => {
-
-                closeShowcase(
-                    transportationModal
-                );
-
-            }
-        );
-
-    }
-
-
-    if (transportationModal) {
-
-        transportationModal.addEventListener(
-            "click",
-            (event) => {
-
-                if (
-                    event.target ===
-                    transportationModal
-                ) {
-
-                    closeShowcase(
-                        transportationModal
-                    );
-
-                }
-
-            }
-        );
-
-    }
-
-
-    /* =====================================================
-       SHOWCASE VIDEO PERFORMANCE SYSTEM
-       
-       HANYA VIDEO YANG TERLIHAT YANG PLAY
-       VIDEO YANG KELUAR LAYAR = PAUSE
-    ===================================================== */
-
-    const showcaseVideos =
-        document.querySelectorAll(
-            ".showcase-card video"
-        );
-
-
-    const previewObserver =
-        new IntersectionObserver(
-            (entries) => {
-
-                entries.forEach((entry) => {
-
-                    const video =
-                        entry.target;
-
-                    const modal =
-                        video.closest(
-                            ".showcase-modal"
-                        );
-
-
-                    /*
-                     * Kalau modal tidak sedang terbuka,
-                     * video harus selalu pause.
-                     */
-
-                    if (
-                        !modal ||
-                        !modal.classList.contains(
-                            "active"
-                        )
-                    ) {
-
-                        video.pause();
-
-                        return;
-
-                    }
-
-
-                    /*
-                     * Video masuk viewport
-                     */
-
-                    if (entry.isIntersecting) {
-
-                        video.muted = true;
-
-                        video.play().catch(() => {});
-
-
-                    /*
-                     * Video keluar viewport
-                     */
-
-                    } else {
-
-                        video.pause();
-
-                    }
-
-                });
-
-            },
-            {
-                threshold: 0.25
-            }
-        );
-
-
-    showcaseVideos.forEach((video) => {
+    document.querySelectorAll(".showcase-card video").forEach((video) => {
 
         video.muted = true;
-
-        video.setAttribute(
-            "muted",
-            ""
-        );
-
-        video.setAttribute(
-            "playsinline",
-            ""
-        );
+        video.setAttribute("muted", "");
+        video.setAttribute("playsinline", "");
 
         previewObserver.observe(video);
-
     });
 
 
-   /* =====================================================
-   SHOWCASE CARD → FULLSCREEN VIDEO
-===================================================== */
+    /* =====================================================
+       SHOWCASE CARD → FULLSCREEN VIDEO / TAB BARU
+    ===================================================== */
 
-const showcaseCards =
-    document.querySelectorAll(".showcase-card");
+    const fullscreenModal = document.getElementById("fullscreenVideoModal");
+    const fullscreenVideo = document.getElementById("fullscreenVideo");
+    const fullscreenClose = document.getElementById("fullscreenVideoClose");
 
+    let previousShowcaseModal = null;
 
-/*
- * Menyimpan modal asal video.
- *
- * Contoh:
- * Automotive → Video 01 → Fullscreen
- *
- * previousShowcaseModal akan berisi
- * automotiveModal.
- */
 
-let previousShowcaseModal = null;
+    document.querySelectorAll(".showcase-card").forEach((card) => {
 
-
-showcaseCards.forEach((card) => {
-
-    card.addEventListener("click", (event) => {
-
-        event.preventDefault();
-        event.stopPropagation();
-
-
-        const videoSource =
-            card.getAttribute("data-video");
-
-        const youtubeId =
-            card.getAttribute("data-youtube");
-
-
-        const externalLink =
-            card.getAttribute("data-link");
-
-
-        /*
-         * Video YouTube / TikTok dibuka di tab baru.
-         */
-
-        if (youtubeId || externalLink) {
-
-            window.open(
-                externalLink ||
-                    `https://www.youtube.com/watch?v=${youtubeId}`,
-                "_blank",
-                "noopener"
-            );
-
-            return;
-
-        }
-
-
-        if (!videoSource) return;
-
-
-        /*
-         * Cari showcase tempat video berada.
-         */
-
-        const parentModal =
-            card.closest(".showcase-modal");
-
-
-        /*
-         * Simpan showcase asal.
-         */
-
-        if (parentModal) {
-
-            previousShowcaseModal =
-                parentModal;
-
-
-            /*
-             * Pause preview video.
-             */
-
-            const videos =
-                parentModal.querySelectorAll(
-                    ".showcase-card video"
-                );
-
-
-            videos.forEach((video) => {
-
-                video.pause();
-
-            });
-
-        }
-
-
-        /*
-         * Buka fullscreen.
-         */
-
-        openFullscreenVideo(
-            videoSource
-        );
-
-    });
-
-});
-
-
-/* =====================================================
-   FULLSCREEN VIDEO
-===================================================== */
-
-const fullscreenModal =
-    document.getElementById(
-        "fullscreenVideoModal"
-    );
-
-
-const fullscreenVideo =
-    document.getElementById(
-        "fullscreenVideo"
-    );
-
-
-const fullscreenClose =
-    document.getElementById(
-        "fullscreenVideoClose"
-    );
-
-
-/*
- * Buka fullscreen.
- */
-
-function openFullscreenVideo(videoSource) {
-
-    if (
-        !fullscreenModal ||
-        !fullscreenVideo ||
-        !videoSource
-    ) {
-        return;
-    }
-
-
-    /*
-     * Bersihkan video sebelumnya.
-     */
-
-    fullscreenVideo.pause();
-
-    fullscreenVideo.removeAttribute(
-        "src"
-    );
-
-    fullscreenVideo.load();
-
-
-    /*
-     * Masukkan video baru.
-     */
-
-    fullscreenVideo.src =
-        videoSource;
-
-
-    /*
-     * Tampilkan fullscreen modal.
-     */
-
-    fullscreenModal.classList.add(
-        "active"
-    );
-
-
-    document.body.classList.add(
-        "video-open"
-    );
-
-
-    /*
-     * Play setelah metadata siap.
-     */
-
-    fullscreenVideo.addEventListener(
-        "loadedmetadata",
-        () => {
-
-            fullscreenVideo.play()
-                .catch(() => {});
-
-        },
-        {
-            once: true
-        }
-    );
-
-}
-
-
-/* =====================================================
-   CLOSE FULLSCREEN VIDEO
-===================================================== */
-
-function closeFullscreenVideo() {
-
-    if (
-        !fullscreenModal ||
-        !fullscreenVideo
-    ) {
-        return;
-    }
-
-
-    /*
-     * Pause fullscreen.
-     */
-
-    fullscreenVideo.pause();
-
-
-    fullscreenVideo.currentTime = 0;
-
-
-    /*
-     * Bersihkan source.
-     */
-
-    fullscreenVideo.removeAttribute(
-        "src"
-    );
-
-    fullscreenVideo.load();
-
-
-    /*
-     * Tutup fullscreen.
-     */
-
-    fullscreenModal.classList.remove(
-        "active"
-    );
-
-
-    /*
-     * =================================================
-     * KEMBALI KE MENU VIDEO
-     * =================================================
-     */
-
-    if (previousShowcaseModal) {
-
-        /*
-         * Tampilkan kembali Project 4 / Project 5.
-         */
-
-        previousShowcaseModal.classList.add(
-            "active"
-        );
-
-
-        /*
-         * Tetap lock halaman utama.
-         */
-
-        document.body.classList.add(
-            "video-open"
-        );
-
-
-        /*
-         * Simpan referensi sementara.
-         */
-
-        const returnedModal =
-            previousShowcaseModal;
-
-
-        /*
-         * Reset variable.
-         */
-
-        previousShowcaseModal = null;
-
-
-        /*
-         * Jalankan preview setelah
-         * modal benar-benar terlihat.
-         */
-
-        setTimeout(() => {
-
-            const videos =
-                returnedModal.querySelectorAll(
-                    ".showcase-card video"
-                );
-
-
-            videos.forEach((video) => {
-
-                const rect =
-                    video.getBoundingClientRect();
-
-
-                const visible =
-                    rect.top <
-                        window.innerHeight &&
-                    rect.bottom > 0;
-
-
-                if (visible) {
-
-                    video.play()
-                        .catch(() => {});
-
-                }
-
-            });
-
-        }, 150);
-
-
-    } else {
-
-        /*
-         * Kalau tidak ada showcase asal,
-         * kembali normal.
-         */
-
-        document.body.classList.remove(
-            "video-open"
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   FULLSCREEN CLOSE BUTTON
-===================================================== */
-
-if (fullscreenClose) {
-
-    fullscreenClose.addEventListener(
-        "click",
-        (event) => {
+        card.addEventListener("click", (event) => {
 
             event.preventDefault();
             event.stopPropagation();
 
-            closeFullscreenVideo();
+            const { video, youtube, link } = card.dataset;
 
-        }
-    );
+            if (youtube || link) {
 
-}
+                window.open(
+                    link || `https://www.youtube.com/watch?v=${youtube}`,
+                    "_blank",
+                    "noopener"
+                );
 
-
-/* =====================================================
-   FULLSCREEN BACKGROUND CLICK
-===================================================== */
-
-if (fullscreenModal) {
-
-    fullscreenModal.addEventListener(
-        "click",
-        (event) => {
-
-            /*
-             * Hanya tutup kalau yang diklik
-             * adalah background modal.
-             */
-
-            if (
-                event.target ===
-                fullscreenModal
-            ) {
-
-                closeFullscreenVideo();
-
+                return;
             }
 
-        }
-    );
+            if (!video) return;
 
-}
+            const parentModal = card.closest(".showcase-modal");
+
+            if (parentModal) {
+
+                previousShowcaseModal = parentModal;
+
+                parentModal.querySelectorAll(".showcase-card video").forEach((v) => v.pause());
+            }
+
+            openFullscreenVideo(video);
+        });
+    });
+
+
+    function openFullscreenVideo(videoSource) {
+
+        if (!fullscreenModal || !fullscreenVideo || !videoSource) return;
+
+        fullscreenVideo.pause();
+        fullscreenVideo.removeAttribute("src");
+        fullscreenVideo.load();
+
+        fullscreenVideo.src = videoSource;
+
+        fullscreenModal.classList.add("active");
+
+        document.body.classList.add("video-open");
+
+        fullscreenVideo.addEventListener("loadedmetadata", () => {
+            fullscreenVideo.play().catch(() => {});
+        }, { once: true });
+    }
+
+
+    function closeFullscreenVideo() {
+
+        if (!fullscreenModal || !fullscreenVideo) return;
+
+        fullscreenVideo.pause();
+        fullscreenVideo.currentTime = 0;
+        fullscreenVideo.removeAttribute("src");
+        fullscreenVideo.load();
+
+        fullscreenModal.classList.remove("active");
+
+        if (previousShowcaseModal) {
+
+            const returnedModal = previousShowcaseModal;
+
+            previousShowcaseModal = null;
+
+            returnedModal.classList.add("active");
+
+            document.body.classList.add("video-open");
+
+            setTimeout(() => playVisible(returnedModal), 150);
+
+        } else {
+
+            document.body.classList.remove("video-open");
+        }
+    }
+
+
+    fullscreenClose?.addEventListener("click", (event) => {
+
+        event.preventDefault();
+        event.stopPropagation();
+
+        closeFullscreenVideo();
+    });
+
+
+    fullscreenModal?.addEventListener("click", (event) => {
+        if (event.target === fullscreenModal) closeFullscreenVideo();
+    });
 
 
     /* =====================================================
        ESC KEY
     ===================================================== */
 
-    document.addEventListener(
-        "keydown",
-        (event) => {
+    document.addEventListener("keydown", (event) => {
 
-            if (event.key !== "Escape") {
-                return;
-            }
+        if (event.key !== "Escape") return;
 
-
-            /*
-             * Prioritas 1:
-             * Fullscreen video
-             */
-
-            if (
-                fullscreenModal &&
-                fullscreenModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeFullscreenVideo();
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 2:
-             * Travel video
-             */
-
-            if (
-                videoModal &&
-                videoModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeVideoModal();
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 3:
-             * Travel & Event
-             */
-
-            if (
-                travelModal &&
-                travelModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeShowcase(
-                    travelModal
-                );
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 4:
-             * Automotive
-             */
-
-            if (
-                automotiveModal &&
-                automotiveModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeShowcase(
-                    automotiveModal
-                );
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 5:
-             * Transportation
-             */
-
-            if (
-                transportationModal &&
-                transportationModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeShowcase(
-                    transportationModal
-                );
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 6:
-             * Motion
-             */
-
-            if (
-                motionModal &&
-                motionModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeShowcase(
-                    motionModal
-                );
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 7:
-             * Property Design
-             */
-
-            if (
-                propertyModal &&
-                propertyModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeShowcase(
-                    propertyModal
-                );
-
-                return;
-
-            }
-
-
-            /*
-             * Prioritas 8:
-             * Fashion
-             */
-
-            if (
-                fashionModal &&
-                fashionModal.classList.contains(
-                    "active"
-                )
-            ) {
-
-                closeShowcase(
-                    fashionModal
-                );
-
-            }
-
+        if (fullscreenModal?.classList.contains("active")) {
+            closeFullscreenVideo();
+            return;
         }
-    );
+
+        const activeShowcase =
+            document.querySelector(".showcase-modal.active");
+
+        if (activeShowcase) closeShowcase(activeShowcase);
+    });
 
 });

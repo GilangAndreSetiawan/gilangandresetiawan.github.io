@@ -40,6 +40,11 @@ button {
     font: inherit;
 }
 
+:focus-visible {
+    outline: 1px solid #fff;
+    outline-offset: 4px;
+}
+
 img,
 video {
     max-width: 100%;
@@ -2218,6 +2223,8 @@ footer {
 }
 
 .showcase-desc {
+    display: block;
+
     color: #e4e4e4;
 
     font-size: 11px;
@@ -2235,6 +2242,25 @@ footer {
     font-size: 8px;
 
     letter-spacing: 0.14em;
+}
+
+
+.showcase-empty {
+    grid-column: 1 / -1;
+
+    padding: 90px 20px;
+
+    border: 1px dashed var(--line);
+
+    text-align: center;
+
+    color: var(--text-muted);
+
+    font-family: var(--display);
+
+    font-size: 11px;
+
+    letter-spacing: 0.3em;
 }
 
 
@@ -2347,6 +2373,10 @@ footer {
         gap: 25px;
     }
 
+    .stat strong {
+        font-size: clamp(24px, 4.2vw, 38px);
+    }
+
     .stat {
         border-bottom: none;
 
@@ -2404,7 +2434,7 @@ footer {
     }
 
     .nav-menu a {
-        font-size: 8px;
+        font-size: 9px;
 
         letter-spacing: 0.12em;
     }
@@ -2477,7 +2507,7 @@ footer {
     }
 
     .big-result strong {
-        font-size: 58px;
+        font-size: clamp(44px, 15vw, 58px);
     }
 
     .footer-container {
